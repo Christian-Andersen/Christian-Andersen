@@ -25,12 +25,12 @@ I build small, sharp tools — mostly systems work in Rust and Zig, with Python 
 
 More at [github.com/Christian-Andersen?tab=repositories](https://github.com/Christian-Andersen?tab=repositories).
 
-## GitHub
+## What I reach for
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Christian-Andersen&show_icons=true&hide_title=true&hide_rank=true&hide_border=true&theme=tokyonight" alt="Christian's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Christian-Andersen&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
+- **Rust** — CLIs and systems tools: [`rush`](https://github.com/Christian-Andersen/rush), [`media-purger`](https://github.com/Christian-Andersen/media-purger)
+- **Zig** — low-level experiments: [`zigsh`](https://github.com/Christian-Andersen/zigsh), [`zigedit`](https://github.com/Christian-Andersen/zigedit), [`zigbrain`](https://github.com/Christian-Andersen/zigbrain)
+- **Python** — LLM/ML work and quick utilities: [`softmaxlint`](https://github.com/Christian-Andersen/softmaxlint), Jellyfin tooling
+- **TypeScript** — small web apps, when a UI is actually needed: [`vox-duel`](https://github.com/Christian-Andersen/vox-duel), [`trevs-paddock`](https://github.com/Christian-Andersen/trevs-paddock)
 
 ## Elsewhere
 
