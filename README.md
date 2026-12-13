@@ -28,7 +28,7 @@ More at [github.com/Christian-Andersen?tab=repositories](https://github.com/Chri
 ## GitHub
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Christian-Andersen&show_icons=true&hide_title=true&hide_border=true&theme=tokyonight" alt="Christian's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Christian-Andersen&show_icons=true&hide_title=true&hide_rank=true&hide_border=true&theme=tokyonight" alt="Christian's GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Christian-Andersen&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top languages" />
 </p>
 
